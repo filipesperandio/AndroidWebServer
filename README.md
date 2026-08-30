@@ -1,8 +1,10 @@
+
+
 # AndroidWebServer
 
 Simple experimentation running an http server within an android device (using [nanohttpd](https://github.com/NanoHttpd/nanohttpd)).
 
-Deploying this this app to a device allows you to call `adb shell` commands in the device from the network, using the apps's perspective.
+Deploying this app to a device allows you to call `adb shell` commands in the device from the network, using the apps's perspective.
 Please note that calling `adb shell` directly from your computer through an USB connected device or emulator have different permissions
 and does not behave the same way.
 
